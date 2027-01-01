@@ -1,0 +1,8 @@
+{
+  "name": "CtxVehicleFirmwareCommon",
+  "version": "1.0.1",
+  "description": "Shared ESP32 CAN service updater, service boot, and baud detection libraries",
+  "build": {
+    "srcDir": "src"
+  }
+}
