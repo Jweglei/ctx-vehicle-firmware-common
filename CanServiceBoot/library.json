@@ -1,0 +1,7 @@
+{
+  "name": "CanServiceBoot",
+  "version": "2.0.0",
+  "description": "Public-sequence CAN entry into a retained ESP32 factory updater",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}

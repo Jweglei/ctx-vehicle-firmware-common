@@ -1,0 +1,8 @@
+{
+  "name": "CanServiceBaud",
+  "version": "1.0.0",
+  "description": "Common callback-based CAN bitrate detector for ESP32 vehicle controllers",
+  "build": {
+    "srcDir": "src"
+  }
+}

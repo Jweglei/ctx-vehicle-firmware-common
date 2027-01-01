@@ -1,0 +1,7 @@
+{
+  "name": "CanServiceUpdater",
+  "version": "1.0.0",
+  "description": "In-application CAN firmware updater: accepts the CAN flashing station's public service sequence and block transfer protocol, writing the image to the inactive OTA slot",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
